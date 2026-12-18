@@ -115,8 +115,7 @@ main {
   display: grid;
   grid-template-columns: 12rem 1fr;
   gap: 1rem var(--gap);
-  padding-block: 3.5rem;
-  border-top: 2px solid var(--ink);
+  padding-block: 5rem;
 }
 
 .block h2 {
