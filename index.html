@@ -3,196 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nick Nogueira — Computer Science student at Stonehill College. Data analytics, machine learning, and software engineering.">
+  <meta name="description" content="Nick Nogueira, computer science and data analytics student at Stonehill College. Projects, experience, and resume.">
   <title>Nick Nogueira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
- 
-  <!-- ── HEADER ──────────────────────────────────────────── -->
-  <header>
-    <div class="header-inner">
-      <span class="header-name">Nick Nogueira</span>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav>
-        <a href="#about">about</a>
-        <a href="#experience">experience</a>
-        <a href="#projects">projects</a>
-        <a href="#coursework">coursework</a>
-        <a href="#resume">resume</a>
-        <a href="#contact">contact</a>
-      </nav>
-    </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="#main">Nick Nogueira</a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#coursework">Coursework</a>
+      <a href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
- 
-  <main>
- 
-    <!-- ── ABOUT ────────────────────────────────────────── -->
-    <section id="about" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">about</p>
-        <div class="about-grid">
-          <img
-            src="images/headshot 2028.jpg"
-            alt="Portrait of Nick Nogueira"
-            class="about-photo"
-            width="180"
-            height="180"
-            loading="eager"
-          />
-          <div class="about-text">
-            <p>
-              I'm <strong>Nick Nogueira</strong>, a Computer Science student at <strong>Stonehill College</strong>
-              (Expected Graduation: <strong>May 2027</strong>), pursuing a <strong>B.S. in Computer Science</strong>
-              with minors in Business Administration and Data Analytics.
-            </p>
-            <p>
-              My work sits at the intersection of data, systems, and decision-making —
-              from machine learning models that predict soccer outcomes to simulations
-              that stress-test card-counting strategies. I like problems where the
-              math and the real world have to talk to each other.
-            </p>
-            <p>
-              First-generation college student. Proud recipient of the
-              <strong>Hispanic Scholarship Fund</strong>, <strong>Ronald E. Burton Scholarship</strong>,
-              and the <strong>Yawkey Endowed Scholarship</strong>.
-            </p>
-            <div class="about-badges">
-              <span class="badge">Computer Science</span>
-              <span class="badge">Data Analytics</span>
-              <span class="badge">Business Administration</span>
-              <span class="badge">Dean's List — Fall 2025 & Spring 2026</span>
-            </div>
-          </div>
-        </div>
+
+  <main id="main">
+
+    <section class="intro" aria-labelledby="intro-title">
+      <img
+        class="intro-photo"
+        src="images/headshot 2028.jpg"
+        alt="Nick Nogueira"
+        width="916"
+        height="688"
+      >
+      <div class="intro-text">
+        <h1 id="intro-title">I'm Nick, a computer science student who uses data to answer questions in sports and business.</h1>
+        <p>
+          I'm at Stonehill College, graduating in May 2027 with a B.S. in Computer Science
+          and minors in Data Analytics and Business Administration. Most of my projects start
+          with a question, like whether sacking a manager keeps a club up or how much ten games
+          tell you about a season, and end with a model that tries to answer it. On the
+          business side, I've worked in IT and security at Waters Corporation and Bflexion.
+        </p>
+        <p>
+          I'm a first-generation college student and a Hispanic Scholarship Fund,
+          Ronald E. Burton, and Yawkey Endowed scholar. Dean's List, Fall 2025 and Spring 2026.
+        </p>
+        <p class="intro-actions">
+          <a class="button" href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf">Resume (PDF)</a>
+          <a class="button button-quiet" href="mailto:nnogueira2@students.stonehill.edu">Email me</a>
+        </p>
       </div>
     </section>
- 
-    <!-- ── EXPERIENCE ───────────────────────────────────── -->
-    <section id="experience" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">experience</p>
-        <h2 class="section-title">Work & Leadership</h2>
-        <!--
-          Content is injected here by script.js reading data/experience.js
-          To add a role: open data/experience.js and add an object to the array
-        -->
-        <div class="experience-list" id="experience-list"></div>
+
+    <section id="experience" class="block" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div id="experience-list"></div>
+    </section>
+
+    <section id="projects" class="block" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div id="projects-list"></div>
+    </section>
+
+    <section id="coursework" class="block" aria-labelledby="coursework-title">
+      <h2 id="coursework-title">Coursework and skills</h2>
+      <div>
+        <div class="courses" id="coursework-grid"></div>
+        <h3 class="skills-title">Skills</h3>
+        <dl class="skills" id="skills-groups"></dl>
       </div>
     </section>
- 
-    <!-- ── PROJECTS ─────────────────────────────────────── -->
-    <section id="projects" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">projects</p>
-        <h2 class="section-title">Selected Work</h2>
-        <!--
-          Content is injected here by script.js reading data/projects.js
-          To add a project: open data/projects.js and add an object to the array
-        -->
-        <div class="projects-list" id="projects-list"></div>
-      </div>
+
+    <section id="contact" class="block" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <dl class="contact">
+        <dt>Email</dt>
+        <dd><a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a></dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:+15083618847">(508) 361-8847</a></dd>
+        <dt>LinkedIn</dt>
+        <dd><a href="https://www.linkedin.com/in/nick-nogueira/">linkedin.com/in/nick-nogueira</a></dd>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/Nicolas-Nogueira">github.com/Nicolas-Nogueira</a></dd>
+      </dl>
     </section>
- 
-    <!-- ── COURSEWORK ───────────────────────────────────── -->
-    <section id="coursework" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">coursework</p>
-        <h2 class="section-title">Relevant Coursework</h2>
-        <!--
-          Content is injected here by script.js reading data/coursework.js
-          To add a course: open data/coursework.js and add to the right category
-        -->
-        <div class="coursework-grid" id="coursework-grid"></div>
- 
-        <!--
-          Technical Skills lives here, grouped under Coursework since the two
-          map directly: skills are the hands-on output of the courses above.
-          Content injected by script.js reading data/skills.js
-        -->
-        <p class="section-eyebrow" style="margin-top: var(--space-8);">technical skills</p>
-        <div class="skills-groups" id="skills-groups"></div>
-      </div>
-    </section>
- 
-    <!-- ── RESUME ───────────────────────────────────────── -->
-    <section id="resume" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">resume</p>
-        <h2 class="section-title">Resume</h2>
-        <div class="resume-actions">
-          <a class="btn btn-primary" href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf" target="_blank" rel="noopener">Open PDF ↗</a>
-          <a class="btn" href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf" download>Download ↓</a>
-        </div>
-        <details class="resume-preview">
-          <summary>Preview on page</summary>
-          <div class="resume-embed">
-            <object
-              data="images/.pdf"
-              type="application/pdf"
-              width="100%"
-              height="800"
-            >
-              <p style="padding: 1rem; color: var(--text-secondary); font-size: 14px;">
-                Your browser can't display PDFs inline.
-                <a href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf" target="_blank" rel="noopener" style="color: var(--accent);">Open the PDF ↗</a>
-              </p>
-            </object>
-          </div>
-        </details>
-      </div>
-    </section>
- 
-    <!-- ── CONTACT ──────────────────────────────────────── -->
-    <section id="contact" class="reveal">
-      <div class="container">
-        <p class="section-eyebrow">contact</p>
-        <h2 class="section-title">Get in Touch</h2>
-        <div class="contact-list">
-          <div class="contact-row">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">
-              <a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a>
-            </span>
-          </div>
-          <div class="contact-row">
-            <span class="contact-label">Phone</span>
-            <span class="contact-value">
-              <a href="tel:15083618847">(508) 361-8847</a>
-            </span>
-          </div>
-          <div class="contact-row">
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">
-              <a href="https://www.linkedin.com/in/nick-nogueira/" target="_blank" rel="noopener">linkedin.com/in/nick-nogueira ↗</a>
-            </span>
-          </div>
-          <div class="contact-row">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">
-              <a href="https://github.com/Nicolas-Nogueira" target="_blank" rel="noopener">github.com/Nicolas-Nogueira ↗</a>
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
- 
+
   </main>
- 
-  <!-- ── FOOTER ───────────────────────────────────────────── -->
-  <footer>
-    <p>© <span id="footer-year"></span> Nick Nogueira — Hosted on GitHub Pages</p>
+
+  <footer class="site-footer">
+    <p>© <span id="footer-year">2026</span> Nick Nogueira</p>
   </footer>
- 
-  <!--
-    type="module" is required for ES module imports in script.js
-    (the import statements at the top of that file).
-    This works in all modern browsers and needs no build step.
-    DO NOT remove type="module" — without it, every import in
-    script.js throws "Cannot use import statement outside a module"
-    and none of the render functions run.
-  -->
+
+  <!-- type="module" is required: script.js imports the data files. -->
   <script type="module" src="script.js"></script>
- 
 </body>
 </html>

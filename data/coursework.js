@@ -1,15 +1,4 @@
-// ============================================================
-// COURSEWORK DATA — your single source of truth
-//
-// To add a course:
-//   1. Find the right category below (or add a new one)
-//   2. Add the course name as a string in the courses array
-//   3. Save — it appears automatically
-//
-// To add a new category:
-//   1. Add a new object at the bottom: { category: "Name", courses: [] }
-//   2. Fill in the courses array
-// ============================================================
+// Courses grouped by area. Add a course to a group, or add a new { category, courses } group.
 
 export const coursework = [
   {
