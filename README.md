@@ -10,16 +10,17 @@ It's a plain HTML, CSS and JavaScript site with no build step. GitHub Actions pu
 |---|---|
 | `index.html` | The page: intro, section headings, contact details, resume link |
 | `style.css` | All styles. Colors, font and spacing are variables at the top in `:root` |
-| `script.js` | Fills in Experience, Projects, Coursework and Skills from `data/` |
-| `data/experience.js` | Jobs, newest first |
+| `script.js` | Fills in projects, work, skills and courses from `data/`, and runs the scroll fade-in |
+| `data/experience.js` | Jobs, newest first, one sentence each |
 | `data/projects.js` | Projects, newest first. Each entry should match its GitHub repo |
 | `data/coursework.js` | Courses grouped by area |
 | `data/skills.js` | Skills grouped by area |
 | `images/` | Headshot and resume PDF |
+| `images/charts/` | The chart on each project card (SVG), drawn from that project's own data |
 
 ## Editing content
 
-Most updates only touch a file in `data/`. Copy an existing entry, change the text, and push. The comment at the top of each file lists its fields.
+Most updates only touch a file in `data/`. A project's `image` field points at its chart in `images/charts/`; leave it out and the card shows text only. Copy an existing entry, change the text, and push. The comment at the top of each file lists its fields.
 
 To swap the resume, put the new PDF in `images/` and update the two links to it in `index.html` (the Resume link in the header and the Resume (PDF) button).
 

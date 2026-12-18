@@ -16,9 +16,9 @@
   <header class="site-header">
     <a class="site-name" href="#main">Nick Nogueira</a>
     <nav aria-label="Sections">
-      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#coursework">Coursework</a>
+      <a href="#experience">Work</a>
+      <a href="#coursework">Classes</a>
       <a href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -54,37 +54,41 @@
       </div>
     </section>
 
+    <section id="projects" class="block block-wide" aria-labelledby="projects-title">
+      <h2 id="projects-title">Things I've built</h2>
+      <div class="projects" id="projects-list"></div>
+    </section>
+
     <section id="experience" class="block" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <div id="experience-list"></div>
-    </section>
-
-    <section id="projects" class="block" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <div id="projects-list"></div>
-    </section>
-
-    <section id="coursework" class="block" aria-labelledby="coursework-title">
-      <h2 id="coursework-title">Coursework and skills</h2>
+      <h2 id="experience-title">Where I've worked</h2>
       <div>
-        <div class="courses" id="coursework-grid"></div>
-        <h3 class="skills-title">Skills</h3>
-        <dl class="skills" id="skills-groups"></dl>
+        <div id="experience-list"></div>
+        <p class="more"><a href="images/Nogueira_Nicolas_Base_Resume_2026-27 (3).pdf">Full details on my resume (PDF)</a></p>
       </div>
     </section>
 
-    <section id="contact" class="block" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <dl class="contact">
-        <dt>Email</dt>
-        <dd><a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a></dd>
-        <dt>Phone</dt>
-        <dd><a href="tel:+15083618847">(508) 361-8847</a></dd>
-        <dt>LinkedIn</dt>
-        <dd><a href="https://www.linkedin.com/in/nick-nogueira/">linkedin.com/in/nick-nogueira</a></dd>
-        <dt>GitHub</dt>
-        <dd><a href="https://github.com/Nicolas-Nogueira">github.com/Nicolas-Nogueira</a></dd>
-      </dl>
+    <section id="coursework" class="block" aria-labelledby="coursework-title">
+      <h2 id="coursework-title">Classes and tools</h2>
+      <div>
+        <dl class="skills" id="skills-groups"></dl>
+        <details class="courses-toggle">
+          <summary>Show all my courses</summary>
+          <div class="courses" id="coursework-grid"></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="block sign-off" aria-labelledby="contact-title">
+      <h2 id="contact-title">Say hi</h2>
+      <div>
+        <p class="sign-off-line">Email is the quickest way to reach me:</p>
+        <p class="sign-off-email"><a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a></p>
+        <p class="sign-off-links">
+          <a href="https://www.linkedin.com/in/nick-nogueira/">LinkedIn</a>
+          <a href="https://github.com/Nicolas-Nogueira">GitHub</a>
+          <a href="tel:+15083618847">(508) 361-8847</a>
+        </p>
+      </div>
     </section>
 
   </main>
