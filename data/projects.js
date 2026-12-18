@@ -1,53 +1,60 @@
-// ============================================================
-// PROJECTS DATA — your single source of truth
-//
-// To add a new project:
-//   1. Copy one of the objects below
-//   2. Fill in your details
-//   3. Save — it appears on the site automatically
+// Projects, newest first. Each one should match its GitHub repo.
 //
 // Fields:
-//   title       (required) — project name
-//   description (required) — 1–2 sentences
-//   tags        (required) — array of strings
-//   links       (required) — at least one of: repo, live
-//   year        (optional) — shown in the index column
-// ============================================================
+//   title       (required) project name
+//   description (required) one or two plain sentences
+//   tags        (required) languages and tools, shown as "Built with ..."
+//   links       (required) at least one of: repo, live
+//   year        (optional) year the work started
+//   note        (optional) short context, e.g. "group project for CSC 322"
 
 export const projects = [
   {
-    title: "Counting Blackjack",
-    description: "Python simulation comparing card-counting agents against random agents across thousands of hands. Implements Hi-Lo and other counting systems with configurable bankroll and bet-spread parameters.",
-    tags: ["Python", "Algorithms", "Simulation", "Decision Trees"],
+    title: "Do manager changes predict relegation?",
+    description: "We built logistic regression models on 520 Premier League club-seasons (2000–01 to 2025–26) to see whether a mid-season manager change helps predict relegation. Clubs that change managers do go down more often, but once you know their points and goal difference after 25 games, the manager data adds nothing.",
+    tags: ["Python", "pandas", "scikit-learn", "Jupyter"],
     links: {
-      repo: "https://github.com/Nicolas-Nogueira/Counting-BJ",
+      repo: "https://github.com/Nicolas-Nogueira/epl-manager-change-analysis",
     },
-    year: "2024",
+    year: "2026",
+    note: "group project for CSC 322",
   },
   {
-    title: "Predicting Premier League Table 2024–25",
-    description: "Machine learning model predicting final EPL standings using historical match data, xG metrics, and team-level features. Evaluated against actual 2024–25 outcomes.",
-    tags: ["Python", "Machine Learning", "Soccer Analytics", "pandas"],
+    title: "BSU professor salary vs. rating",
+    description: "I matched 175 Bridgewater State professors' 2025 salaries from the state payroll with their Rate My Professors scores. A linear regression in R found no real link between the two (r² = 0.0055, p = 0.328).",
+    tags: ["R", "R Markdown", "Vega-Lite"],
+    links: {
+      repo: "https://github.com/Nicolas-Nogueira/BSU-Professors-Salary-vs-Professors-Rating",
+      live: "https://nicolas-nogueira.github.io/BSU-Professors-Salary-vs-Professors-Rating/Prof%20Salary%20vs%20Prof%20Rating%20BSU/dashboard.html",
+    },
+    year: "2026",
+  },
+  {
+    title: "Premier League 2024–25 dashboard",
+    description: "An interactive dashboard of the 2024–25 season: each team's league position by gameweek, plus goals scored and conceded, broken down by scorer and opponent. We changed it based on feedback from a user study.",
+    tags: ["Vega-Lite", "Python", "pandas", "HTML"],
+    links: {
+      repo: "https://github.com/Remmie08/Data_vis_final_project",
+      live: "https://stonehill-csc321.github.io/assets/PremierLeague/final_vega_lite.html",
+    },
+    year: "2025",
+    note: "group project for CSC 321",
+  },
+  {
+    title: "Predicting the 2024–25 Premier League table",
+    description: "I scraped ten seasons of team stats from FBref and trained a random forest on early-season form to predict the final 2024–25 table. It picked Liverpool as champions and got all three relegated teams right, but was off by 4.8 places per team on average.",
+    tags: ["Python", "pandas", "scikit-learn", "matplotlib", "Jupyter"],
     links: {
       repo: "https://github.com/Nicolas-Nogueira/Predicting-premier-league-table-for-2024-2025",
     },
     year: "2025",
   },
   {
-    title: "Premier League 24/25 — Interactive Dashboard",
-    description: "Team final project for CSC 321: Data Visualization. Interactive Vega-Lite dashboard exploring goal data across teams, players, and matchweeks through a user-centered design process.",
-    tags: ["Vega-Lite", "Data Visualization", "Sports Analytics", "UX Design"],
+    title: "Card-counting blackjack agent",
+    description: "A simulation of 100 rounds of six-deck blackjack with two players. One plays basic strategy and sizes its bets from a Hi-Lo true count; the other hits or stands at random. It plots both bankrolls over time.",
+    tags: ["Python", "matplotlib"],
     links: {
-      live: "https://stonehill-csc321.github.io/assets/PremierLeague/final_vega_lite.html",
-    },
-    year: "2025",
-  },
-  {
-    title: "BSU Professor Salary vs. Rating",
-    description: "Statistical analysis of Bridgewater State professor salaries against Rate My Professors scores. R regression confirms no meaningful relationship (r²=0.0055, p=0.328), validating institutional salary structures.",
-    tags: ["R", "Data Analytics", "Vega-Lite", "Statistics"],
-    links: {
-      repo: "https://github.com/Nicolas-Nogueira/BSU-Professors-Salary-vs-Professors-Rating",
+      repo: "https://github.com/Nicolas-Nogueira/Counting-BJ",
     },
     year: "2025",
   },
