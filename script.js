@@ -10,23 +10,26 @@ function render(id, items, toHtml) {
   document.getElementById(id).innerHTML = items.map(toHtml).join('');
 }
 
-render('experience-list', experience, e => `
-  <article class="entry">
-    <h3>${e.role}</h3>
-    <p class="meta">${e.company}<br>${e.dates}</p>
-    <ul>${e.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+render('projects-list', projects, p => `
+  <article class="project">
+    ${p.image ? `<img src="${p.image}" alt="${p.alt}" loading="lazy">` : ''}
+    <div class="project-text">
+      <h3>${p.title}</h3>
+      <p class="meta">${[p.year, p.note].filter(Boolean).join(', ')}</p>
+      <p>${p.description}</p>
+      <p class="meta">Built with ${p.tags.join(', ')}</p>
+      <p class="links">
+        ${p.links.repo ? `<a href="${p.links.repo}">Code on GitHub</a>` : ''}
+        ${p.links.live ? `<a href="${p.links.live}">See it live</a>` : ''}
+      </p>
+    </div>
   </article>`);
 
-render('projects-list', projects, p => `
-  <article class="entry">
-    <h3>${p.title}</h3>
-    <p class="meta">${[p.year, p.note].filter(Boolean).join(', ')}</p>
-    <p>${p.description}</p>
-    <p class="meta">Built with ${p.tags.join(', ')}</p>
-    <p class="links">
-      ${p.links.repo ? `<a href="${p.links.repo}">Code on GitHub</a>` : ''}
-      ${p.links.live ? `<a href="${p.links.live}">See it live</a>` : ''}
-    </p>
+render('experience-list', experience, e => `
+  <article class="job">
+    <h3>${e.role}, <span>${e.company}</span></h3>
+    <p class="meta">${e.dates}</p>
+    <p>${e.summary}</p>
   </article>`);
 
 render('coursework-grid', coursework, g => `

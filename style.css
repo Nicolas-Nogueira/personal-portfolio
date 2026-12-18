@@ -115,8 +115,7 @@ main {
   display: grid;
   grid-template-columns: 12rem 1fr;
   gap: 1rem var(--gap);
-  padding-block: 3.5rem;
-  border-top: 2px solid var(--ink);
+  padding-block: 5rem;
 }
 
 .block h2 {
@@ -126,38 +125,52 @@ main {
   line-height: 1.1;
 }
 
-.entry { max-width: var(--measure); }
-.entry + .entry { margin-top: 2.75rem; }
-.entry h3 { font-size: 1.4rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.01em; }
-.entry p + p, .entry ul { margin-top: 0.6rem; }
-.entry ul { padding-left: 1.1rem; }
-.entry li + li { margin-top: 0.35rem; }
+.block-wide { grid-template-columns: 1fr; }
+
+/* Projects: chart on top, text below. The first project spans the full width. */
+.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem var(--gap); }
+.project img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; padding: 0.5rem; border: 1px solid var(--rule); border-radius: 0.5rem; margin-bottom: 1.25rem; }
+.project:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--gap); align-items: center; }
+.project:first-child img { margin-bottom: 0; }
+.project h3 { font-size: 1.4rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.01em; }
+.project:first-child h3 { font-size: 1.9rem; font-stretch: 85%; }
+.project-text p + p { margin-top: 0.6rem; }
 
 .meta { color: var(--ink-2); font-size: 1rem; margin-top: 0.2rem; }
-
 .links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 
-/* Coursework and skills */
-.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 2rem var(--gap); }
-.courses h3, .skills-title { font-size: 1.1rem; font-weight: 650; margin-bottom: 0.5rem; }
-.courses ul { list-style: none; padding: 0; color: var(--ink-2); }
-.courses li { padding-block: 0.15rem; }
+/* Work */
+.job { max-width: var(--measure); }
+.job + .job { margin-top: 1.75rem; }
+.job h3 { font-size: 1.2rem; font-weight: 650; }
+.job h3 span { font-weight: 400; }
+.job p + p { margin-top: 0.4rem; }
+.more { margin-top: 1.75rem; }
 
-.skills-title { margin-top: 2.5rem; }
+/* Classes and tools */
 .skills div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-block: 0.35rem; }
 .skills dt { font-weight: 600; }
 .skills dd { color: var(--ink-2); }
+.courses-toggle { margin-top: 1.5rem; }
+.courses-toggle summary { cursor: pointer; color: var(--link); text-decoration: underline; text-underline-offset: 0.18em; width: fit-content; }
+.courses-toggle summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; background: var(--mark); color: var(--ink); }
+.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 2rem var(--gap); margin-top: 1.25rem; }
+.courses h3 { font-size: 1.1rem; font-weight: 650; margin-bottom: 0.5rem; }
+.courses ul { list-style: none; padding: 0; color: var(--ink-2); }
+.courses li { padding-block: 0.15rem; }
 
-/* Contact */
-.contact { display: grid; grid-template-columns: 6rem 1fr; gap: 0.6rem 1rem; align-content: start; }
-.contact dt { font-weight: 600; }
-.contact a { overflow-wrap: anywhere; }
+/* Sign-off */
+.sign-off-line { color: var(--ink-2); }
+.sign-off-email { font-size: clamp(1.3rem, 3.4vw, 2.4rem); font-weight: 650; font-stretch: 85%; line-height: 1.15; margin-top: 0.25rem; overflow-wrap: anywhere; }
+.sign-off-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 1.5rem; }
 
 @media (max-width: 760px) {
   .intro { grid-template-columns: 1fr; }
   .intro-photo { width: 10rem; }
   .block { grid-template-columns: 1fr; padding-block: 2.5rem; }
   .skills div { grid-template-columns: 1fr; gap: 0; }
+  .projects, .project:first-child { grid-template-columns: 1fr; }
+  .project:first-child img { margin-bottom: 1.25rem; }
 }
 
 /* Scroll reveal: script.js adds .reveal to each section, then .in-view while it's on screen */

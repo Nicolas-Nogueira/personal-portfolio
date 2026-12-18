@@ -7,6 +7,7 @@
 //   links       (required) at least one of: repo, live
 //   year        (optional) year the work started
 //   note        (optional) short context, e.g. "group project for CSC 322"
+//   image, alt  (optional) a chart from the project's repo, and a sentence describing it
 
 export const projects = [
   {
@@ -16,6 +17,8 @@ export const projects = [
     links: {
       repo: "https://github.com/Nicolas-Nogueira/epl-manager-change-analysis",
     },
+    image: "images/charts/manager-change-relegation.png",
+    alt: "Two bar charts of relegation rate with and without a manager change. All clubs: 29.6% with a change against 10.9% without. Bottom six after 25 games: 50.8% against 45.1%.",
     year: "2026",
     note: "group project for CSC 322",
   },
@@ -27,6 +30,8 @@ export const projects = [
       repo: "https://github.com/Nicolas-Nogueira/BSU-Professors-Salary-vs-Professors-Rating",
       live: "https://nicolas-nogueira.github.io/BSU-Professors-Salary-vs-Professors-Rating/Prof%20Salary%20vs%20Prof%20Rating%20BSU/dashboard.html",
     },
+    image: "images/charts/bsu-salary-vs-rating.png",
+    alt: "Scatter plot of salary against Rate My Professors rating for 175 professors, with a nearly flat regression line.",
     year: "2026",
   },
   {
@@ -37,6 +42,8 @@ export const projects = [
       repo: "https://github.com/Remmie08/Data_vis_final_project",
       live: "https://stonehill-csc321.github.io/assets/PremierLeague/final_vega_lite.html",
     },
+    image: "images/charts/dashboard-positions.jpg",
+    alt: "Line chart from the dashboard showing every team's league position across the 38 gameweeks, one color per team.",
     year: "2025",
     note: "group project for CSC 321",
   },
@@ -47,6 +54,8 @@ export const projects = [
     links: {
       repo: "https://github.com/Nicolas-Nogueira/Predicting-premier-league-table-for-2024-2025",
     },
+    image: "images/pred-vs-actual-2024-25.png",
+    alt: "Bar chart of predicted against actual 2024–25 finishing position for all 20 Premier League teams.",
     year: "2025",
   },
   {
@@ -56,6 +65,8 @@ export const projects = [
     links: {
       repo: "https://github.com/Nicolas-Nogueira/Counting-BJ",
     },
+    image: "images/bankroll-counting-agent-vs-random-agent.png",
+    alt: "Line chart of both bankrolls over 100 games: the counting agent finishes near $1,000 and the random agent goes broke around game 45.",
     year: "2025",
   },
 ];
