@@ -160,6 +160,10 @@ main {
   .skills div { grid-template-columns: 1fr; gap: 0; }
 }
 
+/* Scroll reveal: script.js adds .reveal to each section, then .in-view while it's on screen */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.reveal.in-view { opacity: 1; transform: none; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
