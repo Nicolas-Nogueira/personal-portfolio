@@ -38,3 +38,14 @@ render('coursework-grid', coursework, g => `
 render('skills-groups', skills, g => `<div><dt>${g.category}</dt><dd>${g.items.join(', ')}</dd></div>`);
 
 document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+// Scroll reveal. Sections are only hidden once this runs, so the page still shows if the script fails.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => e.target.classList.toggle('in-view', e.isIntersecting));
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+  document.querySelectorAll('.intro, .block').forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+}
