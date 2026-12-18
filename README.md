@@ -16,11 +16,11 @@ It's a plain HTML, CSS and JavaScript site with no build step. GitHub Actions pu
 | `data/coursework.js` | Courses grouped by area |
 | `data/skills.js` | Skills grouped by area |
 | `images/` | Headshot and resume PDF |
-| `images/charts/` | The chart on each project card (SVG), drawn from that project's own data |
+| `images/charts/` | Charts copied from the project repos for the project cards (the other two cards use charts already in `images/`) |
 
 ## Editing content
 
-Most updates only touch a file in `data/`. A project's `image` field points at its chart in `images/charts/`; leave it out and the card shows text only. Copy an existing entry, change the text, and push. The comment at the top of each file lists its fields.
+Most updates only touch a file in `data/`. A project's `image` field points at a chart from that project's repo; leave it out and the card shows text only. Copy an existing entry, change the text, and push. The comment at the top of each file lists its fields.
 
 To swap the resume, put the new PDF in `images/` and update the two links to it in `index.html` (the Resume link in the header and the Resume (PDF) button).
 

@@ -130,7 +130,7 @@ main {
 
 /* Projects: chart on top, text below. The first project spans the full width. */
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem var(--gap); }
-.project img { width: 100%; border: 1px solid var(--rule); border-radius: 0.5rem; margin-bottom: 1.25rem; }
+.project img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; padding: 0.5rem; border: 1px solid var(--rule); border-radius: 0.5rem; margin-bottom: 1.25rem; }
 .project:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--gap); align-items: center; }
 .project:first-child img { margin-bottom: 0; }
 .project h3 { font-size: 1.4rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.01em; }

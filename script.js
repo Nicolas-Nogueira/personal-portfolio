@@ -12,7 +12,7 @@ function render(id, items, toHtml) {
 
 render('projects-list', projects, p => `
   <article class="project">
-    ${p.image ? `<img src="${p.image}" alt="${p.alt}" width="640" height="400" loading="lazy">` : ''}
+    ${p.image ? `<img src="${p.image}" alt="${p.alt}" loading="lazy">` : ''}
     <div class="project-text">
       <h3>${p.title}</h3>
       <p class="meta">${[p.year, p.note].filter(Boolean).join(', ')}</p>
